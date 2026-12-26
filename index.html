@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:title" content="김종천 ♥ 오지연 결혼합니다" />
+  <meta property="og:description" content="2027년 4월 11일(일) 오전 11시 · 마곡 보타닉파크웨딩 카라홀" />
+  <meta property="og:image" content="https://ojy3293.github.io/Wedding/zine-poster.jpg" />
+  <meta property="og:url" content="https://ojy3293.github.io/Wedding/" />
+  <title>김종천 ♥ 오지연 모바일 청첩장 (청춘 진 콜라주)</title>
+  <style>
+    @font-face {
+      font-family: "GreeenButterChunk";
+      src: url("gb-chunk.ttf") format("truetype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "MaronDiary";
+      src: url("maron-diary.ttf") format("truetype");
+      font-display: swap;
+    }
+    :root {
+      --cream: #F7EEDD;
+      --cream-soft: #FCF7EC;
+      --olive: #5E7D3B;
+      --olive-light: #93AE5E;
+      --teal: #6E9BA8;
+      --coral: #DF8E94;
+      --ochre: #8A652A;
+      --ink: #2E2B24;
+      --ink-soft: #6A6454;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { font-size: 19.5px; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--cream);
+      background-image: radial-gradient(rgba(138,101,42,0.06) 1px, transparent 1px);
+      background-size: 18px 18px;
+      color: var(--ink);
+      font-family: "MaronDiary", "Pretendard", sans-serif;
+      line-height: 1.72;
+      overflow-x: hidden;
+    }
+
+    /* Full-width Warm Illustrated Envelope Opening: Stars + Bride & Groom Cutouts POP UP! */
+    .v3-hero {
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      margin: 0 auto;
+      background: var(--cream);
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .v3-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+    }
+    .v3-bg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+    .v3-stage {
+      background: #F7EEDD radial-gradient(circle at 50% 48%, rgba(255, 252, 242, 0.72), rgba(244, 232, 208, 0.55));
+    }
+    .ransom-board {
+      position: absolute;
+      left: 50%;
+      top: 46%;
+      width: min(86%, 332px);
+      aspect-ratio: 1 / 0.8599;
+      transform: translate(-50%, -50%);
+      z-index: 6;
+    }
+    .r-tile {
+      position: absolute;
+      display: block;
+      pointer-events: none;
+      user-select: none;
+      -webkit-user-drag: none;
+      filter: drop-shadow(0 3px 5px rgba(68, 56, 30, 0.16));
+      opacity: 0;
+      transform: translate(var(--fx), var(--fy)) rotate(var(--fr)) scale(0.92);
+    }
+    .v3-hero.is-popped .r-tile {
+      animation: wiggleIn 1.3s cubic-bezier(0.22, 1, 0.36, 1) var(--fd) forwards;
+    }
+    .v3-hero.is-skipped .r-tile {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: translate(0, var(--ty)) rotate(var(--tr)) scale(var(--ts)) !important;
+    }
+    .v3-hero.is-skipped .burst-star {
+      transition: none !important;
+      opacity: 1 !important;
+      transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(1) rotate(var(--sr, 12deg)) !important;
+    }
+    .v3-hero.is-skipped .v3-names-wrap {
+      transition: none !important;
+      opacity: 1 !important;
+      transform: translateY(0) !important;
+    }
+    @keyframes wiggleIn {
+      0%   { opacity: 0; transform: translate(var(--fx), var(--fy)) rotate(var(--fr)) scale(0.95); }
+      28%  { opacity: 1; }
+      74%  { opacity: 1; transform: translate(calc(var(--fx) * 0.04), calc(var(--ty) + var(--fy) * 0.04)) rotate(calc(var(--tr) + var(--fr) * -0.06)) scale(calc(var(--ts) * 1.02)); }
+      100% { opacity: 1; transform: translate(0, var(--ty)) rotate(var(--tr)) scale(var(--ts)); }
+    }
+    .poster-invite {
+      position: relative;
+      max-width: 460px;
+      margin: 0 auto;
+      background: #F7EEDD;
+      overflow: hidden;
+    }
+    .poster-bg {
+      width: 100%;
+      display: block;
+    }
+    .poster-text {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 7.5%;
+      padding: 0 22px;
+      text-align: center;
+      z-index: 2;
+    }
+    .poster-text .sec-title {
+      color: #20343A;
+    }
+    .poster-prose {
+      font-size: 0.92rem;
+      line-height: 1.95;
+      color: #22353B;
+      white-space: pre-line;
+      margin: 0 0 18px;
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.32);
+    }
+    .poster-family {
+      font-size: 0.88rem;
+      line-height: 1.85;
+      color: #20343A;
+      letter-spacing: 0.01em;
+    }
+    .poster-family span {
+      font-size: 0.78rem;
+      color: #3B545C;
+      margin: 0 4px;
+    }
+    .poster-couple {
+      position: absolute;
+      left: 50%;
+      top: 56%;
+      width: 88%;
+      height: auto;
+      transform: translateX(-50%);
+      pointer-events: none;
+      user-select: none;
+      z-index: 2;
+    }
+    .v3-names-wrap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 67%;
+      text-align: center;
+      z-index: 7;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.65s ease 2.45s, transform 0.65s ease 2.45s;
+    }
+    .v3-hero.is-popped .v3-names-wrap {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .v3-label-img {
+      width: min(56%, 220px);
+      height: auto;
+      display: inline-block;
+      filter: drop-shadow(0 3px 6px rgba(68, 56, 30, 0.14));
+    }
+
+    /* Bursting Lanky iPad-brushed Starfish Stars floating around the ransom-note sentence! */
+    .burst-star {
+      position: absolute;
+      left: 50%;
+      top: 44%;
+      z-index: 5;
+      pointer-events: none;
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.18) rotate(0deg);
+      transition:
+        transform 0.95s cubic-bezier(0.16, 0.92, 0.24, 1.12) var(--sd, 2.0s),
+        opacity 0.4s ease var(--sd, 2.0s);
+    }
+    .v3-hero.is-popped .burst-star {
+      opacity: 1;
+      transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(1) rotate(var(--sr, 12deg));
+    }
+    .v3-hint {
+      position: absolute;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      z-index: 9;
+      font-size: 0.74rem;
+      color: #4A3818;
+      background: rgba(252, 249, 236, 0.88);
+      border: 1.5px solid #B59557;
+      padding: 5px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    /* Indie Youth Zine Body Sections */
+    .zine-shell {
+      max-width: 460px;
+      margin: 0 auto;
+      padding: 8px 16px calc(52px + env(safe-area-inset-bottom));
+    }
+    .zine-sec {
+      padding: 38px 10px 34px;
+      text-align: center;
+      border-bottom: 1.5px solid rgba(94, 125, 59, 0.18);
+    }
+    .zine-sec:last-child { border-bottom: none; }
+    .sec-title {
+      font-family: "GreeenButterChunk", "MaronDiary", sans-serif;
+      font-size: 1.56rem;
+      font-weight: 700;
+      color: var(--olive);
+      margin: 0 0 18px;
+      letter-spacing: 0.04em;
+    }
+    .sec-title-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .sec-title-bar .sec-title { margin: 0; }
+    .mini-star {
+      width: 16px;
+      height: 16px;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    /* Invitation */
+    .invite-prose {
+      font-size: 0.92rem;
+      line-height: 2.02;
+      color: var(--ink);
+      margin: 0 0 24px;
+      white-space: pre-line;
+    }
+    .family-box {
+      display: inline-grid;
+      gap: 7px;
+      padding: 14px 22px;
+      background: var(--cream-soft);
+      border: 1.5px solid rgba(94, 125, 59, 0.28);
+      border-radius: 6px;
+      font-size: 0.87rem;
+    }
+    .family-box span { color: var(--ink-soft); font-size: 0.8rem; }
+
+    /* Calendar */
+    .cal-box {
+      background: var(--cream-soft);
+      border: 1.5px solid rgba(94, 125, 59, 0.26);
+      border-radius: 8px;
+      padding: 20px 16px;
+    }
+    .cal-month {
+      font-family: "GreeenButterChunk", "MaronDiary", sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--teal);
+      margin: 0 0 14px;
+    }
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      row-gap: 10px;
+      font-size: 0.85rem;
+      align-items: center;
+      justify-items: center;
+    }
+    .cal-dow { font-family: "MaronDiary", sans-serif; font-size: 0.86rem; color: var(--ink-soft); margin-bottom: 4px; }
+    .cal-sun { color: var(--coral); }
+    .cal-wed {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--olive);
+      color: #FDF9EA;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+    }
+    .cal-tapestry-sec {
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+    .cal-tapestry-wrap {
+      width: 100%;
+      line-height: 0;
+      text-align: center;
+    }
+    .cal-tapestry-img {
+      width: min(94%, 356px);
+      height: auto;
+      display: inline-block;
+      filter: drop-shadow(0 6px 14px rgba(96, 82, 58, 0.14));
+    }
+    .cal-dday { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid rgba(94, 125, 59, 0.16); font-size: 0.84rem; color: var(--ink-soft); }
+    .cal-dday strong { color: var(--olive); }
+
+    /* Gallery — Full-bleed Indie Zine Sky-Blue Cloud Canvas (no separate box, ZERO photo cropping!) */
+    .zine-sec-sky {
+      position: relative;
+      width: calc(100% + 32px);
+      margin-left: -16px;
+      margin-right: -16px;
+      padding: 46px 0 42px;
+      text-align: center;
+      background:
+        linear-gradient(to bottom, #F7EEDD 0%, rgba(247, 238, 221, 0) 9%, rgba(247, 238, 221, 0) 91%, #F7EEDD 100%),
+        #6D9BA7 url("sky-collage-bg.jpg") center/cover no-repeat;
+      overflow: hidden;
+    }
+    .zine-sec-sky .sec-title {
+      position: relative;
+      z-index: 6;
+      color: #FBF5DF;
+      text-shadow: 0 2px 6px rgba(34, 56, 62, 0.32);
+      margin-bottom: 18px;
+    }
+    .sky-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      width: 100%;
+    }
+    .sky-track::-webkit-scrollbar { display: none; }
+    .sky-slide {
+      flex: 0 0 100%;
+      scroll-snap-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sky-single-frame {
+      position: relative;
+      width: 82%;
+      max-width: 320px;
+      padding: 12px 12px 16px;
+      background-color: #F7F1E2;
+      background-image:
+        repeating-linear-gradient(0deg, rgba(138,120,90,0.06) 0 1px, transparent 1px 4px),
+        repeating-linear-gradient(90deg, rgba(138,120,90,0.05) 0 1px, transparent 1px 4px);
+      outline: 1.4px dashed rgba(128, 108, 78, 0.45);
+      outline-offset: -6px;
+      box-shadow: 0 8px 20px rgba(24, 42, 48, 0.28);
+      border-radius: 2px;
+      cursor: pointer;
+    }
+    .sky-single-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 1px;
+    }
+    .sky-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      margin: 14px 0 6px;
+    }
+    .sky-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(251, 245, 223, 0.42);
+      transition: all 0.2s ease;
+    }
+    .sky-dot.active {
+      width: 18px;
+      border-radius: 999px;
+      background: #FBF5DF;
+    }
+    .sky-collage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 390 / 610;
+      margin: 0 auto;
+    }
+    .sky-svg-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 4;
+    }
+    .sky-thread-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 2;
+    }
+    .gal-item {
+      position: absolute;
+      cursor: pointer;
+      z-index: 3;
+      transition: transform 0.2s ease;
+    }
+    .gal-item:active { transform: scale(0.98); }
+    .gal-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .gal-olive {
+      padding: 10px;
+      background-color: #829A52;
+      background-image:
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.07) 0 1px, transparent 1px 4px),
+        repeating-linear-gradient(90deg, rgba(60,78,32,0.08) 0 1px, transparent 1px 4px);
+      outline: 1.6px dashed rgba(251, 245, 223, 0.78);
+      outline-offset: -5px;
+      box-shadow: 0 6px 18px rgba(34, 56, 62, 0.28);
+      border-radius: 2px;
+    }
+    .gal-torn {
+      padding: 9px;
+      background-color: #F7F1E2;
+      background-image:
+        repeating-linear-gradient(0deg, rgba(138,120,90,0.06) 0 1px, transparent 1px 4px),
+        repeating-linear-gradient(90deg, rgba(138,120,90,0.05) 0 1px, transparent 1px 4px);
+      outline: 1.3px dashed rgba(130, 108, 76, 0.44);
+      outline-offset: -5px;
+      box-shadow: 0 5px 14px rgba(34, 56, 62, 0.24);
+      border-radius: 2px;
+    }
+    /* All 4 photos use native 2:3 ratio (height: auto) with ZERO overlap! */
+    .gal-p1 { left: 4.5%; top: 2.5%; width: 49%; transform: rotate(-0.8deg); }
+    .gal-p2 { right: 5.5%; top: 2.5%; width: 32%; transform: rotate(1.3deg); }
+    .gal-p3 { left: 4.5%; bottom: 5%; width: 32%; transform: rotate(-1.4deg); }
+    .gal-p4 { right: 4.5%; bottom: 4%; width: 54%; transform: rotate(0.7deg); }
+    .sky-thumbs {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 12px 14px 4px;
+      margin-top: 4px;
+      position: relative;
+      z-index: 6;
+    }
+    .sky-thumbs::-webkit-scrollbar { display: none; }
+    .sky-thumb {
+      flex: 0 0 58px;
+      width: 58px;
+      height: 58px;
+      padding: 3px;
+      background: #F7F1E2;
+      border: 1px dashed rgba(120, 102, 74, 0.42);
+      border-radius: 2px;
+      cursor: pointer;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(24, 42, 48, 0.24);
+    }
+    .sky-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .sky-thumb:active { transform: scale(0.94); }
+    .gal-hint {
+      position: relative;
+      z-index: 6;
+      font-size: 0.77rem;
+      color: #FBF5DF;
+      text-shadow: 0 1px 4px rgba(34, 56, 62, 0.35);
+      margin: 10px 0 0;
+    }
+
+    /* Location */
+    .venue-name { font-size: 1rem; font-weight: 500; margin: 0 0 5px; }
+    .venue-meta { font-size: 0.84rem; color: var(--ink-soft); margin: 2px 0; }
+    .venue-meta a { color: var(--ink-soft); text-decoration: none; }
+    .map-card { margin: 16px 0 12px; border: 2px solid rgba(110, 155, 168, 0.45); border-radius: 6px; overflow: hidden; background: #fff; }
+    .map-card img { width: 100%; display: block; }
+    .map-btns {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .map-link-btn {
+      flex: 1;
+      max-width: 170px;
+      display: inline-block;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      text-decoration: none;
+      text-align: center;
+    }
+    .btn-naver { background: #3E8E5A; color: #FDF9EA; }
+    .btn-kakao { background: #E9C852; color: #3B2B14; }
+    /* Delicate Thin-Thread Embroidery Accents */
+    .emb-wrap { position: relative; }
+    .emb-float {
+      position: absolute;
+      pointer-events: none;
+      user-select: none;
+      height: auto;
+      z-index: 3;
+      mix-blend-mode: multiply;
+    }
+    .emb-center {
+      display: block;
+      margin: -4px auto 12px;
+      height: auto;
+      mix-blend-mode: multiply;
+      pointer-events: none;
+    }
+    .tp-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+    .tp-head h3 { margin: 0 !important; font-size: 0.94rem !important; }
+    .tp-emb {
+      width: 74px;
+      height: 58px;
+      object-fit: contain;
+      flex-shrink: 0;
+      mix-blend-mode: multiply;
+      flex-shrink: 0;
+    }
+    .cal-tapestry-wrap { position: relative; }
+    .cal-pin {
+      position: absolute;
+      top: -18px;
+      left: 50%;
+      width: 48px;
+      height: auto;
+      transform: translateX(-50%);
+      z-index: 6;
+      pointer-events: none;
+      filter: drop-shadow(0 3px 4px rgba(56, 44, 34, 0.24));
+    }
+    .map-card-wrap { position: relative; margin: 14px 0 12px; }
+    .map-card-wrap .map-card { margin: 0; }
+    .map-light-overlap {
+      position: absolute;
+      top: -38px;
+      left: -8px;
+      width: 62px;
+      height: auto;
+      z-index: 5;
+      pointer-events: none;
+      transform: rotate(-8deg);
+      mix-blend-mode: multiply;
+    }
+    .tp-list { display: grid; gap: 4px; text-align: left; }
+    .tp-card {
+      position: relative;
+      border: none;
+      border-bottom: 1px dashed rgba(130, 114, 88, 0.28);
+      border-radius: 0;
+      padding: 16px 4px 18px;
+      background: transparent;
+      filter: none;
+    }
+    .tp-card:last-child { border-bottom: none; }
+    .tp-card-1, .tp-card-2, .tp-card-3, .tp-card-4 { transform: none; }
+    .tp-card h3 { font-size: 0.87rem; color: var(--olive); margin: 0 0 4px; }
+    .tp-card p { font-size: 0.81rem; margin: 2px 0; line-height: 1.62; word-break: keep-all; overflow-wrap: break-word; }
+    .tp-note { color: var(--ink-soft) !important; font-size: 0.77rem !important; margin-top: 6px !important; line-height: 1.72 !important; }
+    .tp-red-thread {
+      color: var(--ink);
+      font-weight: 500;
+      padding-bottom: 3px;
+      background-image: repeating-linear-gradient(90deg, #C93A32 0 7px, transparent 7px 11px);
+      background-repeat: repeat-x;
+      background-position: 0 100%;
+      background-size: 11px 2.3px;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+
+    /* Accounts — Felt Button Envelopes */
+    .gift-prose { font-size: 0.85rem; line-height: 1.85; color: var(--ink-soft); margin: 0 0 18px; }
+    .env-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .env-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      padding: 0;
+      cursor: pointer;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), filter 0.2s ease;
+    }
+    .env-btn img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+      filter: drop-shadow(0 5px 10px rgba(82, 68, 46, 0.14));
+    }
+    .env-btn:active { transform: scale(0.96); }
+    .env-btn.active { transform: translateY(-4px); }
+    .env-btn.active img { filter: drop-shadow(0 9px 16px rgba(82, 68, 46, 0.20)); }
+    .acc-group { margin-bottom: 10px; text-align: left; }
+    .acc-panel {
+      display: none;
+      padding: 16px 14px;
+      border-radius: 8px;
+      background: #FAF5E8;
+      margin-bottom: 10px;
+      text-align: left;
+      animation: noteSlideUp 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .acc-panel.open { display: block; }
+    .acc-panel.is-groom { border: 1.5px dashed rgba(108, 146, 178, 0.65); }
+    .acc-panel.is-bride { border: 1.5px dashed rgba(218, 146, 158, 0.72); }
+    .acc-note-head {
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(94, 125, 59, 0.14);
+    }
+    .acc-panel.is-groom .acc-note-head { color: #4A6E8C; }
+    .acc-panel.is-bride .acc-note-head { color: #B4606E; }
+    @keyframes noteSlideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+      background: var(--cream-soft);
+      border-radius: 6px;
+      padding: 13px 15px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      color: var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+    .acc-panel {
+      display: none;
+      margin-top: 5px;
+      padding: 4px 14px;
+      background: var(--cream-soft);
+      border: 1.5px solid rgba(94, 125, 59, 0.22);
+      border-radius: 6px;
+      font-size: 0.8rem;
+    }
+    .acc-panel.open { display: block; }
+    .acc-row { padding: 10px 0; border-bottom: 1px solid rgba(94, 125, 59, 0.14); }
+    .acc-row:last-child { border-bottom: none; }
+    .acc-name { font-weight: 500; margin-bottom: 4px; }
+    .acc-line { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--ink-soft); margin-top: 3px; }
+    .acc-line a { color: var(--ink-soft); text-decoration: none; }
+    .icon-btn {
+      appearance: none;
+      border: 1px solid rgba(94, 125, 59, 0.3);
+      background: var(--cream);
+      color: var(--olive);
+      width: 29px;
+      height: 29px;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .icon-btn svg { width: 13px; height: 13px; }
+
+    /* Guestbook — Scattered Embroidered Wappen Cloth */
+    .wappen-cloth {
+      position: relative;
+      background: #FAF6EC;
+      border: 1px solid rgba(188, 176, 152, 0.42);
+      border-radius: 6px;
+      padding: 20px 12px 24px;
+      margin-bottom: 18px;
+      background-image: linear-gradient(to right, rgba(218, 208, 188, 0.16) 1px, transparent 1px),
+                        linear-gradient(to right, rgba(255, 255, 255, 0.45) 14px, transparent 14px);
+      background-size: 96px 100%, 72px 100%;
+    }
+    /* Guestbook — Heirloom Square Linen Handkerchief Grid (4 x 4) */
+    .hanky-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px 8px;
+      margin: 4px 0 20px;
+      min-height: 84px;
+    }
+    .hanky-tile {
+      position: relative;
+      appearance: none;
+      border: none;
+      padding: 0;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: transparent url("hanky-tile.png") center/100% 100% no-repeat;
+      border-radius: 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      filter: drop-shadow(0 2px 5px rgba(58, 46, 32, 0.16));
+      transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+      overflow: hidden;
+    }
+    .hanky-tile::before {
+      content: "";
+      position: absolute;
+      inset: 11%;
+      border: 1px dashed var(--thread-color, #9E3B3B);
+      opacity: 0.42;
+      pointer-events: none;
+    }
+    .hanky-tile-name {
+      position: relative;
+      z-index: 2;
+      font-family: "MaronDiary", sans-serif;
+      font-size: 0.94rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--thread-color, #9E3B3B);
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75);
+      padding: 0 12%;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+    .hanky-tile:active { transform: scale(0.93); }
+    .hanky-empty {
+      grid-column: 1 / -1;
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+      padding: 26px 0;
+      text-align: center;
+      margin: 0;
+    }
+    .gb-note-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(34, 30, 22, 0.56);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+    }
+    .gb-note-modal.open { display: flex; }
+    .hanky-modal-card {
+      position: relative;
+      width: min(100%, 326px);
+      aspect-ratio: 1 / 1;
+      background: transparent url("hanky-tile.png") center/100% 100% no-repeat;
+      border-radius: 0;
+      padding: 46px 40px 38px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      filter: drop-shadow(0 14px 28px rgba(26, 22, 16, 0.28));
+      animation: noteSlideUp 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hanky-modal-card::before {
+      content: "";
+      position: absolute;
+      inset: 10%;
+      border: 1.5px dashed var(--thread-color, #9E3B3B);
+      opacity: 0.38;
+      pointer-events: none;
+    }
+    .gb-note-name {
+      position: relative;
+      z-index: 2;
+      font-family: "MaronDiary", sans-serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--thread-color, #9E3B3B);
+      margin: 0 0 2px;
+      letter-spacing: 0.04em;
+    }
+    .gb-note-date {
+      position: relative;
+      z-index: 2;
+      font-size: 0.7rem;
+      color: rgba(66, 58, 48, 0.65);
+      margin: 0 0 12px;
+    }
+    .gb-note-body {
+      position: relative;
+      z-index: 2;
+      font-family: "MaronDiary", sans-serif;
+      font-size: 1.02rem;
+      line-height: 1.55;
+      color: var(--thread-color, #9E3B3B);
+      margin: 0 0 10px;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 120px;
+      overflow-y: auto;
+    }
+    .hanky-modal-heart {
+      position: relative;
+      z-index: 2;
+      width: 14px;
+      height: 14px;
+      margin: 0 0 12px;
+      fill: var(--thread-color, #9E3B3B);
+    }
+    .gb-note-close {
+      position: relative;
+      z-index: 2;
+      appearance: none;
+      border: 1px solid rgba(90, 78, 64, 0.3);
+      background: rgba(255, 253, 248, 0.78);
+      color: var(--ink-soft);
+      font-size: 0.76rem;
+      padding: 5px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .gb-form { display: grid; gap: 9px; margin-bottom: 6px; }
+    .gb-input, .gb-textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 6px;
+      border: 1.5px solid rgba(94, 125, 59, 0.28);
+      background: var(--cream-soft);
+      font-family: inherit;
+      font-size: 0.85rem;
+      color: var(--ink);
+      outline: none;
+    }
+    .gb-textarea { min-height: 76px; resize: vertical; }
+    .gb-submit {
+      min-height: 44px;
+      border-radius: 6px;
+      border: none;
+      background: var(--olive);
+      color: #FDF9EA;
+      font-family: inherit;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    .gb-list { display: grid; gap: 10px; text-align: left; }
+    .gb-card {
+      background: var(--cream-soft);
+      border: 1.5px solid rgba(94, 125, 59, 0.22);
+      border-radius: 6px;
+      padding: 13px 15px;
+    }
+    .gb-head { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--ink-soft); margin-bottom: 4px; }
+    .gb-head strong { color: var(--olive); font-weight: 500; font-size: 0.86rem; }
+    .gb-msg { margin: 0; font-size: 0.85rem; color: var(--ink); word-break: break-word; }
+
+    /* Swipeable Fullscreen Lightbox & Toast */
+    .lightbox { position: fixed; inset: 0; z-index: 90; background: rgba(24, 21, 16, 0.92); display: none; flex-direction: column; align-items: center; justify-content: center; }
+    .lightbox.open { display: flex; }
+    .lb-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .lb-track::-webkit-scrollbar { display: none; }
+    .lb-slide {
+      flex: 0 0 100%;
+      height: 100%;
+      scroll-snap-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 58px 20px 64px;
+    }
+    .lb-slide img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 3px; }
+    .lb-counter {
+      position: absolute;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-family: "Pretendard", sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      pointer-events: none;
+    }
+    .lb-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: rgba(255, 255, 255, 0.18);
+      color: #fff;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 1.4rem;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 95;
+    }
+    .lb-prev { left: 10px; }
+    .lb-next { right: 10px; }
+    .lightbox-close { position: absolute; top: calc(16px + env(safe-area-inset-top)); right: 16px; border: none; background: rgba(255,255,255,0.22); color: #fff; width: 38px; height: 38px; border-radius: 50%; font-size: 1rem; cursor: pointer; z-index: 95; }
+    .toast { position: fixed; bottom: calc(24px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%) translateY(18px); background: var(--olive); color: #fff; font-size: 0.8rem; padding: 9px 16px; border-radius: 6px; opacity: 0; pointer-events: none; transition: all 0.2s ease; z-index: 120; }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <!-- Opening: Two Hands Holding Open Envelope -> Bursting Crayon Stars + Bride & Groom Cutouts POP UP! -->
+  <header class="v3-hero" id="v3Hero" aria-label="천 패치워크 아플리케 알파벳과 불가사리 별 오프닝">
+    <div class="v3-stage">
+      <!-- 19 individual magazine cutout tiles crawling in from off-screen -->
+      <div class="ransom-board" aria-label="We're getting married">
+          <img class="r-tile" src="patch-letters/p0c0.png" alt="" style="left:14.4%;top:2.71%;width:21.92%;height:auto;--fx:-260px;--fy:-180px;--fr:-32deg;--fd:0.1s;--ts:1.08;--ty:-4px;--tr:-4.5deg;" />
+          <img class="r-tile" src="patch-letters/p0c1.png" alt="" style="left:36.96%;top:2.41%;width:12.45%;height:auto;--fx:-180px;--fy:-310px;--fr:24deg;--fd:0.21s;--ts:0.9;--ty:3px;--tr:3.5deg;" />
+          <img class="r-tile" src="patch-letters/p0c2.png" alt="" style="left:50.45%;top:0.3%;width:5.45%;height:auto;--fx:20px;--fy:-320px;--fr:-40deg;--fd:0.32s;--ts:1.05;--ty:-5px;--tr:-8.0deg;" />
+          <img class="r-tile" src="patch-letters/p0c3.png" alt="" style="left:56.94%;top:2.41%;width:14.53%;height:auto;--fx:190px;--fy:-290px;--fr:28deg;--fd:0.43s;--ts:1.12;--ty:-1px;--tr:3.0deg;" />
+          <img class="r-tile" src="patch-letters/p0c4.png" alt="" style="left:71.98%;top:2.71%;width:12.71%;height:auto;--fx:280px;--fy:-140px;--fr:-22deg;--fd:0.54s;--ts:0.91;--ty:4px;--tr:-3.5deg;" />
+          <img class="r-tile" src="patch-letters/p1c0.png" alt="" style="left:1.69%;top:37.86%;width:15.56%;height:auto;--fx:-290px;--fy:-60px;--fr:18deg;--fd:0.65s;--ts:1.06;--ty:-3px;--tr:-4.0deg;" />
+          <img class="r-tile" src="patch-letters/p1c1.png" alt="" style="left:18.03%;top:38.16%;width:12.58%;height:auto;--fx:-260px;--fy:120px;--fr:-26deg;--fd:0.76s;--ts:0.89;--ty:4px;--tr:3.5deg;" />
+          <img class="r-tile" src="patch-letters/p1c2.png" alt="" style="left:30.74%;top:38.01%;width:14.53%;height:auto;--fx:-140px;--fy:320px;--fr:20deg;--fd:0.87s;--ts:1.1;--ty:-5px;--tr:-2.5deg;" />
+          <img class="r-tile" src="patch-letters/p1c3.png" alt="" style="left:45.27%;top:38.01%;width:14.27%;height:auto;--fx:10px;--fy:-330px;--fr:-16deg;--fd:0.98s;--ts:0.92;--ty:5px;--tr:4.5deg;" />
+          <img class="r-tile" src="patch-letters/p1c4.png" alt="" style="left:60.05%;top:38.16%;width:5.84%;height:auto;--fx:170px;--fy:310px;--fr:30deg;--fd:1.09s;--ts:1.08;--ty:-2px;--tr:-3.5deg;" />
+          <img class="r-tile" src="patch-letters/p1c5.png" alt="" style="left:67.06%;top:38.01%;width:15.18%;height:auto;--fx:290px;--fy:-40px;--fr:-24deg;--fd:1.2s;--ts:0.9;--ty:3px;--tr:3.0deg;" />
+          <img class="r-tile" src="patch-letters/p1c6.png" alt="" style="left:83.14%;top:37.86%;width:15.3%;height:auto;--fx:280px;--fy:110px;--fr:22deg;--fd:1.31s;--ts:1.11;--ty:-4px;--tr:-4.5deg;" />
+          <img class="r-tile" src="patch-letters/p2c0.png" alt="" style="left:0.26%;top:73.6%;width:18.42%;height:auto;--fx:-290px;--fy:200px;--fr:-28deg;--fd:1.42s;--ts:1.09;--ty:-3px;--tr:-3.0deg;" />
+          <img class="r-tile" src="patch-letters/p2c1.png" alt="" style="left:19.07%;top:73.45%;width:15.82%;height:auto;--fx:-160px;--fy:340px;--fr:18deg;--fd:1.53s;--ts:0.91;--ty:4px;--tr:4.0deg;" />
+          <img class="r-tile" src="patch-letters/p2c2.png" alt="" style="left:34.89%;top:73.3%;width:14.4%;height:auto;--fx:-40px;--fy:360px;--fr:-32deg;--fd:1.64s;--ts:1.05;--ty:-4px;--tr:-2.5deg;" />
+          <img class="r-tile" src="patch-letters/p2c3.png" alt="" style="left:50.06%;top:73.45%;width:14.01%;height:auto;--fx:80px;--fy:350px;--fr:26deg;--fd:1.75s;--ts:1.13;--ty:-2px;--tr:3.5deg;" />
+          <img class="r-tile" src="patch-letters/p2c4.png" alt="" style="left:64.85%;top:73.6%;width:5.84%;height:auto;--fx:180px;--fy:330px;--fr:-20deg;--fd:1.86s;--ts:0.89;--ty:5px;--tr:-4.0deg;" />
+          <img class="r-tile" src="patch-letters/p2c5.png" alt="" style="left:71.85%;top:73.45%;width:12.45%;height:auto;--fx:270px;--fy:210px;--fr:24deg;--fd:1.97s;--ts:1.06;--ty:-3px;--tr:2.5deg;" />
+          <img class="r-tile" src="patch-letters/p2c6.png" alt="" style="left:85.08%;top:73.45%;width:14.79%;height:auto;--fx:310px;--fy:130px;--fr:-18deg;--fd:2.08s;--ts:0.94;--ty:3px;--tr:-3.5deg;" />
+      </div>
+
+      <!-- Bursting LANKY, STARFISH-LIKE iPad-brushed stars (blunt softly-rounded corners) -->
+      <svg class="burst-star" width="108" height="108" viewBox="0 0 64 64" style="--tx:-138px; --ty:-178px; --sr:-18deg; --sd:1.85s;"><path d="M31 2 L35 26 L61 19 L39 34 L49 61 L31 39 L10 59 L23 35 L3 24 L27 25 Z" fill="#EFE083" stroke="#EFE083" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <svg class="burst-star" width="96" height="96" viewBox="0 0 64 64" style="--tx:136px; --ty:-198px; --sr:16deg; --sd:1.95s;"><path d="M34 2 L37 26 L61 29 L38 36 L46 61 L30 40 L8 58 L22 33 L4 15 L26 24 Z" fill="#E8D872" stroke="#E8D872" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <svg class="burst-star" width="74" height="74" viewBox="0 0 64 64" style="--tx:146px; --ty:132px; --sr:-14deg; --sd:2.05s;"><path d="M29 2 L35 25 L61 23 L39 35 L49 60 L32 41 L12 61 L21 34 L3 19 L25 24 Z" fill="#BBD0E6" stroke="#BBD0E6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <svg class="burst-star" width="66" height="66" viewBox="0 0 64 64" style="--tx:-24px; --ty:-246px; --sr:12deg; --sd:2.00s;"><path d="M33 2 C34 18, 35 25, 39 27 C46 29, 57 27, 62 29 C50 33, 41 34, 37 38 C34 45, 33 56, 30 62 C28 49, 27 40, 24 37 C17 34, 8 33, 2 31 C14 28, 22 27, 26 23 C29 16, 30 8, 33 2 Z" fill="#C4D8EE" stroke="#C4D8EE" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <svg class="burst-star" width="50" height="50" viewBox="0 0 64 64" style="--tx:-136px; --ty:176px; --sr:-10deg; --sd:2.12s;"><path d="M30 2 L35 27 L61 27 L38 35 L33 61 L27 36 L3 32 L26 27 Z" fill="#A93C5A" stroke="#A93C5A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <svg class="burst-star" width="46" height="46" viewBox="0 0 64 64" style="--tx:12px; --ty:212px; --sr:24deg; --sd:2.18s;"><path d="M29 3 L34 3 L35 27 L56 9 L59 13 L38 30 L60 34 L59 38 L36 34 L47 59 L43 61 L32 37 L17 60 L13 57 L27 35 L3 36 L4 31 L27 29 L12 11 L17 8 L30 27 Z" fill="#DE5A3C" stroke="#DE5A3C" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <svg class="burst-star" width="38" height="38" viewBox="0 0 64 64" style="--tx:88px; --ty:-152px; --sr:-22deg; --sd:2.10s;"><path d="M32 3 L36 4 L35 28 L58 13 L60 17 L37 32 L56 51 L52 54 L34 36 L26 60 L21 58 L29 35 L5 44 L3 39 L27 29 L10 11 L14 8 L30 26 Z" fill="#6E9ED2" stroke="#6E9ED2" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <svg class="burst-star" width="42" height="42" viewBox="0 0 64 64" style="--tx:-152px; --ty:110px; --sr:18deg; --sd:2.22s;"><path d="M32 3 L36 26 L60 20 L39 34 L48 60 L29 40 L11 59 L22 34 L3 22 L26 24 Z" fill="#E89FA6" stroke="#E89FA6" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <svg class="burst-star" width="34" height="34" viewBox="0 0 64 64" style="--tx:-82px; --ty:196px; --sr:8deg; --sd:2.25s;"><path d="M30 3 L35 26 L59 24 L38 34 L46 60 L28 40 L9 58 L22 33 L3 18 L26 24 Z" fill="#93AE5E" stroke="#93AE5E" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    </div>
+  </header>
+
+  <section class="poster-invite" aria-label="초대합니다 포스터">
+    <img class="poster-bg" src="zine-poster.jpg" alt="버터 크림지와 청록 하늘 크레파스 포스터" />
+    <div class="poster-text">
+      <div class="sec-title-bar" style="margin-bottom:14px;">
+        <svg class="mini-star" viewBox="0 0 24 24"><polygon points="12,1 15,9 23,9 16.5,14 19,22 12,17 5,22 7.5,14 1,9 9,9" fill="#93AE5E"/></svg>
+        <h2 class="sec-title">초대합니다</h2>
+        <svg class="mini-star" viewBox="0 0 24 24"><polygon points="12,1 15,9 23,9 16.5,14 19,22 12,17 5,22 7.5,14 1,9 9,9" fill="#93AE5E"/></svg>
+      </div>
+      <p class="poster-prose">따스한 봄 햇살 아래
+서로의 가장 가까운 사람이 되려 합니다.
+
+귀한 발걸음으로 함께해 주시면
+오래도록 감사히 간직하겠습니다.</p>
+      <div class="poster-family">
+        <div>김재권 · 조명이 <span>의 장남</span> 김종천</div>
+        <div>오선진 · 이춘화 <span>의 장녀</span> 오지연</div>
+      </div>
+    </div>
+    <img class="poster-couple" src="couple-meadow-cutout.png" alt="잔디밭에 앉아 하늘을 바라보는 김종천과 오지연" />
+  </section>
+
+  <main class="zine-shell">
+
+    <section class="zine-sec cal-tapestry-sec emb-wrap">
+      <img class="emb-float" src="emb/fw1.png" alt="" style="width:84px;top:12px;left:8px;transform:rotate(-12deg);" />
+      <h2 class="sec-title">예식 안내</h2>
+      <div class="cal-tapestry-wrap">
+        <img class="cal-pin" src="emb/pin-sewing.png" alt="" />
+        <img class="emb-float" src="emb/fw3.png" alt="" style="width:156px;top:-44px;right:-26px;z-index:5;transform:rotate(12deg);" />
+        <img class="emb-float" src="emb/fw2.png" alt="" style="width:132px;bottom:-36px;left:-26px;z-index:5;transform:rotate(-14deg);" />
+        <img class="cal-tapestry-img" src="cal-tapestry.png" alt="2027년 4월 11일 일요일 천 패치워크 달력" />
+      </div>
+      <p class="cal-dday" style="margin-top:16px;">4월 11일 일요일 오전 11시 · <strong id="ddayText">D-0</strong></p>
+    </section>
+
+    <section class="zine-sec-sky">
+      <h2 class="sec-title">우리의 순간</h2>
+      <div class="sky-track" id="skyTrack">
+        <div class="sky-slide">
+      <div class="sky-collage">
+        <!-- Looping mustard thread connecting right-side stars -->
+        <svg class="sky-thread-layer" viewBox="0 0 390 540" fill="none">
+          <path d="M236 42 C202 88, 198 118, 224 128 C252 138, 210 198, 250 236" stroke="#C9B36B" stroke-width="1.8" stroke-linecap="round" opacity="0.82"/>
+          <path d="M242 40 C292 22, 344 58, 362 118 C374 162, 348 214, 272 240" stroke="#C9B36B" stroke-width="1.7" stroke-linecap="round" opacity="0.78"/>
+        </svg>
+
+        <!-- 4 REAL tappable wedding snap photos (NO overlap, NO star overlays!) -->
+        <div class="gal-item gal-olive gal-p1" data-src="photo1.jpg"><img src="photo1.jpg" alt="웨딩 스냅 1" /></div>
+        <div class="gal-item gal-torn gal-p2" data-src="photo2.jpg"><img src="photo2.jpg" alt="웨딩 스냅 2" /></div>
+        <div class="gal-item gal-torn gal-p3" data-src="photo3.jpg"><img src="photo3.jpg" alt="웨딩 스냅 3" /></div>
+        <div class="gal-item gal-olive gal-p4" data-src="photo4.jpg"><img src="photo4.jpg" alt="웨딩 스냅 4" /></div>
+      </div>
+        </div>
+        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo1.jpg"><img src="photo1.jpg" alt="웨딩 스냅 1" /></div></div>
+        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo2.jpg"><img src="photo2.jpg" alt="웨딩 스냅 2" /></div></div>
+        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo3.jpg"><img src="photo3.jpg" alt="웨딩 스냅 3" /></div></div>
+        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo4.jpg"><img src="photo4.jpg" alt="웨딩 스냅 4" /></div></div>
+      </div>
+      <div class="sky-thumbs" id="skyThumbs" aria-label="사진 미리보기 목록"></div>
+      <div class="sky-dots" id="skyDots" aria-hidden="true"></div>
+      <p class="gal-hint">아래 썸네일이나 사진을 누르면 크게 넘겨 볼 수 있어요</p>
+    </section>
+
+    <section class="zine-sec emb-wrap">
+      <img class="emb-float" src="emb/a-stars.png" alt="" style="width:78px;top:6px;right:4px;" />
+      <img class="emb-float" src="emb/fw2.png" alt="" style="width:102px;top:26px;left:4px;transform:rotate(10deg);" />
+      <h2 class="sec-title">오시는 길</h2>
+      <p class="venue-name">마곡 보타닉파크웨딩 · 카라홀</p>
+      <p class="venue-meta">주소: 서울 강서구 마곡중앙5로 6</p>
+      <p class="venue-meta">예식장 번호 : <a href="tel:02-2662-8300">02-2662-8300</a></p>
+
+      <div class="map-card-wrap">
+        <img class="map-light-overlap" src="emb/t-light.png" alt="" />
+        <div class="map-card">
+          <a href="https://map.naver.com/p/search/보타닉파크웨딩"><img src="map-directions.jpg" alt="마곡 보타닉파크웨딩 약도" /></a>
+        </div>
+      </div>
+      <div class="map-btns">
+        <a class="map-link-btn btn-naver" href="https://map.naver.com/p/search/보타닉파크웨딩">네이버 지도</a>
+        <a class="map-link-btn btn-kakao" href="https://place.map.kakao.com/1089036510">카카오맵</a>
+      </div>
+
+      <div class="tp-list">
+        <div class="tp-card tp-card-1"><div class="tp-head"><img class="tp-emb" src="emb/t-subway.png" alt="" /><h3>지하철 이용 시</h3></div><p>- 9호선 · 마곡나루역 1, 2번 출구방면 진입통로 연결</p><p>- 공항철도 · 9호선 환승역 방향 마곡나루역 1, 2번 출구방면 진입통로 연결</p></div>
+        <div class="tp-card tp-card-2"><div class="tp-head"><img class="tp-emb" src="emb/t-bus.png" alt="" /><h3>버스 이용 시</h3></div><p>마곡나루역 정류장 하차</p><p>간선버스 N64 | 지선버스 6642, 6645, 6648 | 마을버스 강서05-1, 강서07</p></div>
+        <div class="tp-card tp-card-3"><div class="tp-head"><img class="tp-emb" src="emb/t-car.png" alt="" /><h3>자차 이용 시</h3></div><p>- 내비게이션: "보타닉파크웨딩 주차장"<br />또는 "마곡동 760" 입력</p><p class="tp-note"><span class="tp-red-thread">보타닉 푸르지오시티 주차장 최초 2시간 무료</span><br />추가 10분당 500원</p></div>
+        <div class="tp-card tp-card-4"><div class="tp-head"><img class="tp-emb" src="emb/t-train.png" alt="" /><h3>KTX 이용 시</h3></div><p>서울역 하차 시 · 공항철도 이용하여 "마곡나루역" 하차</p></div>
+      </div>
+      <img class="emb-float" src="emb/fw3.png" alt="" style="width:130px;bottom:-8px;right:-8px;transform:rotate(-8deg);" />
+    </section>
+
+    <section class="zine-sec emb-wrap">
+      <img class="emb-float" src="emb/fw1.png" alt="" style="width:98px;top:8px;left:4px;transform:rotate(16deg);" />
+      <img class="emb-float" src="emb/fw2.png" alt="" style="width:92px;bottom:4px;right:2px;transform:rotate(-12deg);" />
+      <h2 class="sec-title">마음 전하실 곳</h2>
+      <img class="emb-center" src="emb/a-heart.png" alt="" style="width:118px;" />
+      <p class="gift-prose">전해주시는 따뜻한 축하의 마음을<br />오래도록 간직하며 행복한 모습으로<br />보답하며 살겠습니다.</p>
+      <div class="env-pair">
+        <button class="env-btn" type="button" data-target="accGroom" aria-label="신랑측 계좌 봉투 열기">
+          <img src="env-groom.png" alt="신랑측 펠트 단추 봉투" />
+        </button>
+        <button class="env-btn" type="button" data-target="accBride" aria-label="신부측 계좌 봉투 열기">
+          <img src="env-bride.png" alt="신부측 펠트 단추 봉투" />
+        </button>
+      </div>
+      <div class="acc-panel is-groom" id="accGroom">
+        <p class="acc-note-head">신랑측 계좌번호</p>
+        <div class="acc-row">
+          <div class="acc-name">신랑 김종천</div>
+          <div class="acc-line"><span>카카오뱅크 3333-09-4917893</span><button class="icon-btn" type="button" data-copy="3333094917893" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
+          <div class="acc-line"><a href="tel:010-3812-2931">010-3812-2931</a><a class="icon-btn" href="tel:010-3812-2931" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
+        </div>
+        <div class="acc-row">
+          <div class="acc-name">신랑 아버지 김재권</div>
+          <div class="acc-line"><span>우리은행 141-08-383684</span><button class="icon-btn" type="button" data-copy="14108383684" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
+          <div class="acc-line"><a href="tel:010-9068-2931">010-9068-2931</a><a class="icon-btn" href="tel:010-9068-2931" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
+        </div>
+        <div class="acc-row">
+          <div class="acc-name">신랑 어머니 조명이</div>
+          <div class="acc-line"><span>우리은행 141-08-020040</span><button class="icon-btn" type="button" data-copy="14108020040" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
+          <div class="acc-line"><a href="tel:010-8669-2931">010-8669-2931</a><a class="icon-btn" href="tel:010-8669-2931" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
+        </div>
+      </div>
+      <div class="acc-panel is-bride" id="accBride">
+        <p class="acc-note-head">신부측 계좌번호</p>
+        <div class="acc-row">
+          <div class="acc-name">신부 오지연</div>
+          <div class="acc-line"><span>카카오뱅크 3333-08-2381210</span><button class="icon-btn" type="button" data-copy="3333082381210" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
+          <div class="acc-line"><a href="tel:010-4913-4022">010-4913-4022</a><a class="icon-btn" href="tel:010-4913-4022" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
+        </div>
+        <div class="acc-row">
+          <div class="acc-name">신부 아버지 오선진</div>
+          <div class="acc-line"><span>하나은행 293-810001-44705</span><button class="icon-btn" type="button" data-copy="29381000144705" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
+          <div class="acc-line"><a href="tel:010-5316-4022">010-5316-4022</a><a class="icon-btn" href="tel:010-5316-4022" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
+        </div>
+        <div class="acc-row">
+          <div class="acc-name">신부 어머니 이춘화</div>
+          <div class="acc-line"><span>NH농협 171272-52-004028</span><button class="icon-btn" type="button" data-copy="17127252004028" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
+          <div class="acc-line"><a href="tel:010-8634-9611">010-8634-9611</a><a class="icon-btn" href="tel:010-8634-9611" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="zine-sec emb-wrap">
+      <img class="emb-float" src="emb/a-olive.png" alt="" style="width:68px;top:12px;left:6px;transform:rotate(-6deg);" />
+      <img class="emb-float" src="emb/a-cherry.png" alt="" style="width:62px;top:16px;right:8px;transform:rotate(8deg);" />
+      <img class="emb-float" src="emb/fw1.png" alt="" style="width:76px;top:10px;right:66px;transform:rotate(-15deg);" />
+      <h2 class="sec-title">축하 방명록</h2>
+      <form class="gb-form" id="gbForm">
+        <input class="gb-input" id="gbName" type="text" placeholder="성함" maxlength="30" required />
+        <textarea class="gb-textarea" id="gbMessage" placeholder="따뜻한 축하 메시지를 남겨주세요" maxlength="300" required></textarea>
+        <button class="gb-submit" type="submit">작성하기</button>
+      </form>
+      <div class="hanky-grid" id="gbList" style="margin-top:20px;"></div>
+    </section>
+  </main>
+
+  <div class="gb-note-modal" id="gbModal" role="dialog" aria-modal="true">
+    <div class="hanky-modal-card" id="gbModalCard">
+      <p class="gb-note-name" id="gbModalName"></p>
+      <p class="gb-note-date" id="gbModalDate"></p>
+      <p class="gb-note-body" id="gbModalBody"></p>
+      <svg class="hanky-modal-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-9.2-8.7C1.1 8.8 3.1 5 6.8 5c2.2 0 3.7 1.2 5.2 2.9C13.5 6.2 15 5 17.2 5c3.7 0 5.7 3.8 4 7.3C19 16.6 12 21 12 21z"/></svg>
+      <button class="gb-note-close" id="gbModalClose" type="button">접어두기</button>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="닫기">✕</button>
+    <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="이전 사진">‹</button>
+    <div class="lb-track" id="lbTrack"></div>
+    <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="다음 사진">›</button>
+    <div class="lb-counter" id="lbCounter">1 / 4</div>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const skyTrack = document.getElementById("skyTrack");
+    const skyDots = document.getElementById("skyDots");
+    if (skyTrack && skyDots) {
+      const slideCount = skyTrack.children.length;
+      for (let i = 0; i < slideCount; i++) {
+        const d = document.createElement("span");
+        d.className = "sky-dot" + (i === 0 ? " active" : "");
+        skyDots.appendChild(d);
+      }
+      skyTrack.addEventListener("scroll", () => {
+        const idx = Math.round(skyTrack.scrollLeft / Math.max(1, skyTrack.clientWidth));
+        Array.from(skyDots.children).forEach((el, i) => el.classList.toggle("active", i === idx));
+      }, { passive: true });
+    }
+    const toastEl = document.getElementById("toast");
+    let toastTimer = null;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
+    }
+
+    const v3Hero = document.getElementById("v3Hero");
+    let popTimer = null;
+    function playPop() {
+      clearTimeout(popTimer);
+      v3Hero.classList.remove("is-popped", "is-skipped");
+      void v3Hero.offsetWidth;
+      popTimer = setTimeout(() => v3Hero.classList.add("is-popped"), 160);
+    }
+    function skipPop() {
+      clearTimeout(popTimer);
+      v3Hero.classList.remove("is-popped");
+      v3Hero.classList.add("is-skipped");
+    }
+    v3Hero.addEventListener("click", skipPop);
+    playPop();
+
+    const ddayEl = document.getElementById("ddayText");
+    const target = new Date(2027, 3, 11);
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const diff = Math.ceil((target - today) / (1000 * 60 * 60 * 24));
+    ddayEl.textContent = diff > 0 ? "D-" + diff : diff === 0 ? "D-DAY" : "D+" + Math.abs(diff);
+
+    const lightbox = document.getElementById("lightbox");
+    const lbTrack = document.getElementById("lbTrack");
+    const lbCounter = document.getElementById("lbCounter");
+    const lbPhotos = [];
+    document.querySelectorAll(".gal-item").forEach((item) => {
+      const s = item.dataset.src;
+      if (s && !lbPhotos.includes(s)) lbPhotos.push(s);
+    });
+    lbPhotos.forEach((src, i) => {
+      const slide = document.createElement("div");
+      slide.className = "lb-slide";
+      const img = document.createElement("img");
+      img.src = src;
+      img.alt = "웨딩 스냅 " + (i + 1);
+      slide.appendChild(img);
+      slide.addEventListener("click", (e) => { if (e.target === slide) lightbox.classList.remove("open"); });
+      lbTrack.appendChild(slide);
+
+      const skyThumbs = document.getElementById("skyThumbs");
+      if (skyThumbs) {
+        const th = document.createElement("button");
+        th.type = "button";
+        th.className = "sky-thumb";
+        th.setAttribute("aria-label", "웨딩 스냅 " + (i + 1) + " 크게 보기");
+        const ti = document.createElement("img");
+        ti.src = src;
+        ti.alt = "웨딩 스냅 미리보기 " + (i + 1);
+        th.appendChild(ti);
+        th.addEventListener("click", () => openLightboxAt(src));
+        skyThumbs.appendChild(th);
+      }
+    });
+    let lbIndex = 0;
+    function updateLbCounter(idx) {
+      lbIndex = Math.max(0, Math.min(lbPhotos.length - 1, idx));
+      lbCounter.textContent = (lbIndex + 1) + " / " + lbPhotos.length;
+    }
+    function openLightboxAt(src) {
+      const idx = Math.max(0, lbPhotos.indexOf(src));
+      lightbox.classList.add("open");
+      updateLbCounter(idx);
+      requestAnimationFrame(() => {
+        lbTrack.scrollTo({ left: idx * lbTrack.clientWidth, behavior: "instant" });
+      });
+    }
+    lbTrack.addEventListener("scroll", () => {
+      const idx = Math.round(lbTrack.scrollLeft / Math.max(1, lbTrack.clientWidth));
+      updateLbCounter(idx);
+    }, { passive: true });
+    document.getElementById("lbPrev").addEventListener("click", () => {
+      const next = (lbIndex - 1 + lbPhotos.length) % lbPhotos.length;
+      lbTrack.scrollTo({ left: next * lbTrack.clientWidth, behavior: "smooth" });
+    });
+    document.getElementById("lbNext").addEventListener("click", () => {
+      const next = (lbIndex + 1) % lbPhotos.length;
+      lbTrack.scrollTo({ left: next * lbTrack.clientWidth, behavior: "smooth" });
+    });
+    document.querySelectorAll(".gal-item").forEach((item) => {
+      item.addEventListener("click", () => openLightboxAt(item.dataset.src || ""));
+    });
+    document.getElementById("lightboxClose").addEventListener("click", () => lightbox.classList.remove("open"));
+
+    document.querySelectorAll(".env-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.dataset.target;
+        const panel = document.getElementById(targetId);
+        if (!panel) return;
+        const willOpen = !panel.classList.contains("open");
+        document.querySelectorAll(".acc-panel").forEach((p) => p.classList.remove("open"));
+        document.querySelectorAll(".env-btn").forEach((b) => b.classList.remove("active"));
+        if (willOpen) {
+          panel.classList.add("open");
+          btn.classList.add("active");
+        }
+      });
+    });
+    document.querySelectorAll(".icon-btn[data-copy]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const text = btn.dataset.copy || "";
+        let ok = false;
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+          document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+          ok = document.execCommand("copy"); ta.remove();
+        } catch { ok = false; }
+        showToast(ok ? "계좌번호가 복사되었어요" : "번호를 길게 눌러 복사해 주세요");
+      });
+    });
+
+    const stitchColors = [
+      "#9E3B3B", "#2F5E8E", "#4E7142", "#C4634C",
+      "#8B6B2E", "#4B4A7E", "#8A4665", "#356B6E",
+      "#A8523A", "#566D8A", "#6B5E3F", "#7D423A",
+      "#3E6954", "#94566F", "#475A72", "#6A7236"
+    ];
+    const gbListEl = document.getElementById("gbList");
+    const gbModal = document.getElementById("gbModal");
+    const gbModalCard = document.getElementById("gbModalCard");
+    const gbModalName = document.getElementById("gbModalName");
+    const gbModalDate = document.getElementById("gbModalDate");
+    const gbModalBody = document.getElementById("gbModalBody");
+    document.getElementById("gbModalClose").addEventListener("click", () => gbModal.classList.remove("open"));
+    gbModal.addEventListener("click", (e) => { if (e.target === gbModal) gbModal.classList.remove("open"); });
+
+    function renderGuestbook(data) {
+      if (!data || !Array.isArray(data.entries)) return;
+      gbListEl.innerHTML = "";
+      if (data.entries.length === 0) {
+        const empty = document.createElement("p");
+        empty.className = "hanky-empty";
+        empty.textContent = "첫 번째 손수건에 이름을 수놓아 주세요";
+        gbListEl.appendChild(empty);
+        return;
+      }
+      data.entries.forEach((entry, idx) => {
+        const color = stitchColors[idx % stitchColors.length];
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "hanky-tile";
+        btn.style.setProperty("--thread-color", color);
+        btn.setAttribute("aria-label", (entry.name || "하객") + "님의 축하 손수건 열기");
+        const span = document.createElement("span");
+        span.className = "hanky-tile-name";
+        span.textContent = entry.name || "하객";
+        btn.appendChild(span);
+        btn.addEventListener("click", () => {
+          gbModalCard.style.setProperty("--thread-color", color);
+          gbModalName.textContent = entry.name || "하객";
+          gbModalDate.textContent = entry.created_at || "";
+          gbModalBody.textContent = entry.message || "";
+          gbModal.classList.add("open");
+        });
+        gbListEl.appendChild(btn);
+      });
+    }
+    if (window.initialData) renderGuestbook(window.initialData);
+    else fetch("api/load").then((r) => r.json()).then(renderGuestbook).catch(() => {});
+
+    document.getElementById("gbForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const nameEl = document.getElementById("gbName");
+      const msgEl = document.getElementById("gbMessage");
+      const name = nameEl.value.trim(); const message = msgEl.value.trim();
+      if (!name || !message) return;
+      try {
+        const res = await fetch("api/guestbook", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name, message }) });
+        const data = await res.json();
+        if (data && data.entries) { renderGuestbook(data); nameEl.value = ""; msgEl.value = ""; showToast("축하 메시지가 남았어요"); }
+      } catch { showToast("잠시 후 다시 시도해 주세요"); }
+    });
+  </script>
+</body>
+</html>
