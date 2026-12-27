@@ -924,6 +924,43 @@
       font-family: inherit;
       font-size: 0.88rem;
       cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .gb-submit.is-sending {
+      background: #FFF9EC;
+      color: var(--olive);
+      border: 1.5px dashed rgba(94, 125, 59, 0.55);
+      cursor: wait;
+    }
+    .stitch-loader {
+      width: 68px;
+      height: 24px;
+      flex-shrink: 0;
+      overflow: visible;
+    }
+    .stitch-thread {
+      fill: none;
+      stroke: #C9403A;
+      stroke-width: 2.1;
+      stroke-linecap: round;
+      stroke-dasharray: 6 4;
+      animation: threadFlow 0.7s linear infinite;
+    }
+    .stitch-needle {
+      transform-origin: 48px 12px;
+      animation: needleStitch 0.9s ease-in-out infinite;
+    }
+    @keyframes threadFlow {
+      from { stroke-dashoffset: 20; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes needleStitch {
+      0%, 100% { transform: translate(0, 0) rotate(-14deg); }
+      50% { transform: translate(6px, -3.5px) rotate(-4deg); }
     }
     .gb-list { display: grid; gap: 10px; text-align: left; }
     .gb-card {
@@ -1439,7 +1476,13 @@
       const submitBtn = e.target.querySelector("button[type='submit']");
       const name = nameEl.value.trim(); const message = msgEl.value.trim();
       if (!name || !message) return;
-      if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = "남기는 중..."; }
+      const needleHTML = '<svg class="stitch-loader" viewBox="0 0 74 26" aria-hidden="true">'
+        + '<path class="stitch-thread" d="M2 18 Q 14 23, 24 14 T 46 13" />'
+        + '<g class="stitch-needle">'
+        + '<path d="M44 13 L68 5 L47 16 Z" fill="#9AA4AC" stroke="#5A646B" stroke-width="0.9" stroke-linejoin="round" />'
+        + '<ellipse cx="47.2" cy="13.8" rx="2.1" ry="0.95" transform="rotate(-19 47.2 13.8)" fill="#FFF9EC" stroke="#C9403A" stroke-width="0.9" />'
+        + '</g></svg><span>남기는 중...</span>';
+      if (submitBtn) { submitBtn.disabled = true; submitBtn.classList.add("is-sending"); submitBtn.innerHTML = needleHTML; }
       try {
         const res = await fetch(GUESTBOOK_API, {
           method: "POST",
@@ -1450,7 +1493,7 @@
         if (data && data.entries) { renderGuestbook(data); nameEl.value = ""; msgEl.value = ""; showToast("축하 메시지가 남았어요"); }
         else { showToast("잠시 후 다시 시도해 주세요"); }
       } catch { showToast("잠시 후 다시 시도해 주세요"); }
-      finally { if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "작성하기"; } }
+      finally { if (submitBtn) { submitBtn.disabled = false; submitBtn.classList.remove("is-sending"); submitBtn.textContent = "작성하기"; } }
     });
   </script>
 </body>
