@@ -1392,20 +1392,29 @@
         gbListEl.appendChild(btn);
       });
     }
+    const GUESTBOOK_API = "https://script.google.com/macros/s/AKfycbzhsaiX1envgnSlqDLHRguq3AI-JnfULrkrRglnfkWBGIhPxyGFIpbPNjEfTA3W03cu/exec";
     if (window.initialData) renderGuestbook(window.initialData);
-    else fetch("api/load").then((r) => r.json()).then(renderGuestbook).catch(() => {});
+    else fetch(GUESTBOOK_API + "?t=" + Date.now()).then((r) => r.json()).then(renderGuestbook).catch(() => {});
 
     document.getElementById("gbForm").addEventListener("submit", async (e) => {
       e.preventDefault();
       const nameEl = document.getElementById("gbName");
       const msgEl = document.getElementById("gbMessage");
+      const submitBtn = e.target.querySelector("button[type='submit']");
       const name = nameEl.value.trim(); const message = msgEl.value.trim();
       if (!name || !message) return;
+      if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = "남기는 중..."; }
       try {
-        const res = await fetch("api/guestbook", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name, message }) });
+        const res = await fetch(GUESTBOOK_API, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ name, message })
+        });
         const data = await res.json();
         if (data && data.entries) { renderGuestbook(data); nameEl.value = ""; msgEl.value = ""; showToast("축하 메시지가 남았어요"); }
+        else { showToast("잠시 후 다시 시도해 주세요"); }
       } catch { showToast("잠시 후 다시 시도해 주세요"); }
+      finally { if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "작성하기"; } }
     });
   </script>
 </body>
