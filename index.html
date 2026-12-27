@@ -733,12 +733,13 @@
     .acc-panel.open { display: block; }
     .acc-row { padding: 10px 0; border-bottom: 1px solid rgba(94, 125, 59, 0.14); }
     .acc-row:last-child { border-bottom: none; }
-    .acc-name { font-weight: 500; margin-bottom: 4px; }
+    .acc-name { font-weight: 500; margin-bottom: 4px; display: flex; align-items: baseline; gap: 6px; }
+    .acc-role { font-size: 0.7rem; color: var(--ink-soft); font-weight: 400; }
     .acc-line { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--ink-soft); margin-top: 3px; }
     .acc-acct { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.38; font-family: "Hahmlet", serif; }
     .acc-bank { font-size: 0.62rem; font-weight: 500; color: var(--ink-soft); }
     .acc-num { font-size: 0.7rem; font-weight: 500; color: var(--ink); white-space: nowrap; letter-spacing: 0.01em; }
-    .acc-line a { color: var(--ink-soft); text-decoration: none; font-family: "Hahmlet", serif; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.01em; }
+    .acc-line a { color: var(--ink-soft); text-decoration: none; font-family: "Hahmlet", serif !important; font-size: 0.7rem !important; font-weight: 500; letter-spacing: 0.01em; }
     .icon-btn {
       appearance: none;
       border: 1px solid rgba(94, 125, 59, 0.3);
@@ -1187,17 +1188,17 @@
       <div class="acc-panel is-groom" id="accGroom">
         <p class="acc-note-head">신랑측 계좌번호</p>
         <div class="acc-row">
-          <div class="acc-name">신랑 김종천</div>
+          <div class="acc-name"><span class="acc-role">신랑</span><span>김종천</span></div>
           <div class="acc-line"><span class="acc-acct"><span class="acc-bank">카카오뱅크</span><span class="acc-num">3333-09-4917893</span></span><button class="icon-btn" type="button" data-copy="3333094917893" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
           <div class="acc-line"><a href="tel:010-3812-2931">010-3812-2931</a><a class="icon-btn" href="tel:010-3812-2931" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
         </div>
         <div class="acc-row">
-          <div class="acc-name">신랑 아버지 김재권</div>
+          <div class="acc-name"><span class="acc-role">신랑 아버지</span><span>김재권</span></div>
           <div class="acc-line"><span class="acc-acct"><span class="acc-bank">우리은행</span><span class="acc-num">141-08-383684</span></span><button class="icon-btn" type="button" data-copy="14108383684" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
           <div class="acc-line"><a href="tel:010-9068-2931">010-9068-2931</a><a class="icon-btn" href="tel:010-9068-2931" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
         </div>
         <div class="acc-row">
-          <div class="acc-name">신랑 어머니 조명이</div>
+          <div class="acc-name"><span class="acc-role">신랑 어머니</span><span>조명이</span></div>
           <div class="acc-line"><span class="acc-acct"><span class="acc-bank">우리은행</span><span class="acc-num">141-08-020040</span></span><button class="icon-btn" type="button" data-copy="14108020040" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
           <div class="acc-line"><a href="tel:010-8669-2931">010-8669-2931</a><a class="icon-btn" href="tel:010-8669-2931" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
         </div>
@@ -1205,17 +1206,17 @@
       <div class="acc-panel is-bride" id="accBride">
         <p class="acc-note-head">신부측 계좌번호</p>
         <div class="acc-row">
-          <div class="acc-name">신부 오지연</div>
+          <div class="acc-name"><span class="acc-role">신부</span><span>오지연</span></div>
           <div class="acc-line"><span class="acc-acct"><span class="acc-bank">카카오뱅크</span><span class="acc-num">3333-08-2381210</span></span><button class="icon-btn" type="button" data-copy="3333082381210" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
           <div class="acc-line"><a href="tel:010-4913-4022">010-4913-4022</a><a class="icon-btn" href="tel:010-4913-4022" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
         </div>
         <div class="acc-row">
-          <div class="acc-name">신부 아버지 오선진</div>
+          <div class="acc-name"><span class="acc-role">신부 아버지</span><span>오선진</span></div>
           <div class="acc-line"><span class="acc-acct"><span class="acc-bank">하나은행</span><span class="acc-num">293-810001-44705</span></span><button class="icon-btn" type="button" data-copy="29381000144705" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
           <div class="acc-line"><a href="tel:010-5316-4022">010-5316-4022</a><a class="icon-btn" href="tel:010-5316-4022" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
         </div>
         <div class="acc-row">
-          <div class="acc-name">신부 어머니 이춘화</div>
+          <div class="acc-name"><span class="acc-role">신부 어머니</span><span>이춘화</span></div>
           <div class="acc-line"><span class="acc-acct"><span class="acc-bank">NH농협</span><span class="acc-num">171272-52-004028</span></span><button class="icon-btn" type="button" data-copy="17127252004028" aria-label="복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>
           <div class="acc-line"><a href="tel:010-8634-9611">010-8634-9611</a><a class="icon-btn" href="tel:010-8634-9611" aria-label="전화"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></div>
         </div>
