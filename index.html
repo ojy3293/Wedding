@@ -1026,9 +1026,61 @@
     .lightbox-close { position: absolute; top: calc(16px + env(safe-area-inset-top)); right: 16px; border: none; background: rgba(255,255,255,0.22); color: #fff; width: 38px; height: 38px; border-radius: 50%; font-size: 1rem; cursor: pointer; z-index: 95; }
     .toast { position: fixed; bottom: calc(24px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%) translateY(18px); background: var(--olive); color: #fff; font-size: 0.8rem; padding: 9px 16px; border-radius: 6px; opacity: 0; pointer-events: none; transition: all 0.2s ease; z-index: 120; }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Handcrafted white wool-felt staff + puffy black felt note BGM button */
+    .bgm-btn {
+      position: fixed;
+      top: calc(10px + env(safe-area-inset-top));
+      right: 10px;
+      z-index: 90;
+      width: 68px;
+      height: 44px;
+      border: none;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 0.18s ease, opacity 0.2s ease, filter 0.2s ease;
+      filter: drop-shadow(0 3px 6px rgba(24, 34, 42, 0.22)) grayscale(0.2);
+      opacity: 0.72;
+    }
+    .bgm-btn img {
+      display: block;
+      width: 100%;
+      height: auto;
+      pointer-events: none;
+    }
+    .bgm-btn:active { transform: scale(0.92); }
+    .bgm-btn.is-playing {
+      opacity: 1;
+      filter: drop-shadow(0 4px 8px rgba(24, 34, 42, 0.26));
+      animation: bgmBob 2.2s ease-in-out infinite;
+    }
+    .bgm-slash {
+      position: absolute;
+      width: 34px;
+      height: 2.2px;
+      background: rgba(185, 94, 80, 0.85);
+      border-radius: 2px;
+      transform: rotate(-32deg);
+      pointer-events: none;
+    }
+    .bgm-btn.is-playing .bgm-slash { display: none; }
+    @keyframes bgmBob {
+      0%, 100% { transform: translateY(0) rotate(-2deg); }
+      50% { transform: translateY(-2.5px) rotate(2deg); }
+    }
   </style>
 </head>
 <body>
+  <audio id="bgmAudio" src="bgm.mp3" loop preload="metadata" playsinline></audio>
+  <button id="bgmBtn" class="bgm-btn" type="button" aria-label="배경음악 재생 및 일시정지">
+    <img src="emb/bgm-note.png" alt="배경음악 버튼" />
+    <span class="bgm-slash" aria-hidden="true"></span>
+  </button>
   <!-- Opening: Two Hands Holding Open Envelope -> Bursting Crayon Stars + Bride & Groom Cutouts POP UP! -->
   <header class="v3-hero" id="v3Hero" aria-label="천 패치워크 아플리케 알파벳과 불가사리 별 오프닝">
     <div class="v3-stage">
@@ -1483,6 +1535,45 @@
       } catch { showToast("잠시 후 다시 시도해 주세요"); }
       finally { if (submitBtn) { submitBtn.disabled = false; submitBtn.classList.remove("is-sending"); submitBtn.textContent = "작성하기"; } }
     });
+
+    /* BGM Play/Pause + First-touch Autoplay */
+    (() => {
+      const audio = document.getElementById("bgmAudio");
+      const btn = document.getElementById("bgmBtn");
+      if (!audio || !btn) return;
+      audio.volume = 0.52;
+      let userPaused = false;
+      const syncUi = () => btn.classList.toggle("is-playing", !audio.paused);
+      audio.addEventListener("play", syncUi);
+      audio.addEventListener("pause", syncUi);
+      audio.addEventListener("ended", syncUi);
+
+      const tryPlay = () => {
+        if (userPaused || !audio.paused) return;
+        const p = audio.play();
+        if (p && typeof p.catch === "function") p.catch(() => {});
+      };
+
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (audio.paused) {
+          userPaused = false;
+          audio.play().catch(() => {});
+        } else {
+          userPaused = true;
+          audio.pause();
+        }
+      });
+
+      const onFirstInteract = (e) => {
+        if (e.target && e.target.closest && e.target.closest("#bgmBtn")) return;
+        tryPlay();
+        window.removeEventListener("pointerdown", onFirstInteract, true);
+        window.removeEventListener("touchstart", onFirstInteract, true);
+      };
+      window.addEventListener("pointerdown", onFirstInteract, { capture: true, passive: true });
+      window.addEventListener("touchstart", onFirstInteract, { capture: true, passive: true });
+    })();
   </script>
 </body>
 </html>
