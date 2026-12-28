@@ -532,21 +532,60 @@
     }
 
     /* Location */
-    .venue-name { font-size: 1rem; font-weight: 500; margin: 0 0 5px; }
-    .venue-meta { font-size: 0.84rem; color: var(--ink-soft); margin: 2px 0; }
-    .venue-meta a { color: var(--ink-soft); text-decoration: none; }
-    .venue-addr-row { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px; }
+    .venue-name { font-size: 1rem; font-weight: 500; margin: 0 0 10px; }
+    .venue-patch {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      margin: 0 auto 14px;
+      padding: 13px 16px 12px;
+      max-width: 340px;
+      background: #FFFBF2;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(84, 68, 44, 0.06);
+    }
+    .venue-patch::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1.5px dashed rgba(94, 125, 59, 0.56);
+      border-radius: 5px;
+      pointer-events: none;
+    }
+    .venue-meta { font-size: 0.84rem; color: var(--ink-soft); margin: 0; position: relative; z-index: 1; }
+    .venue-addr-row { display: inline-flex; align-items: center; justify-content: center; flex-wrap: nowrap; gap: 8px; }
+    .venue-addr-text {
+      font-family: "Hahmlet", serif !important;
+      font-size: 0.72rem !important;
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      word-spacing: 0;
+      white-space: nowrap;
+    }
+    .venue-tel-line {
+      font-family: "Hahmlet", serif !important;
+      font-size: 0.62rem !important;
+      font-weight: 400;
+      color: var(--ink-soft);
+      letter-spacing: 0.01em;
+      word-spacing: 0;
+    }
+    .venue-tel-line a { color: var(--ink-soft); text-decoration: none; font-family: "Hahmlet", serif !important; }
     .addr-copy-btn {
-      font-family: inherit;
-      font-size: 0.62rem;
+      font-family: "MaronDiary", sans-serif;
+      font-size: 0.58rem;
       line-height: 1;
-      padding: 4px 8px;
+      padding: 4px 9px;
       border-radius: 999px;
-      border: 1.2px solid rgba(94, 125, 59, 0.45);
-      background: rgba(255, 252, 244, 0.85);
+      border: 1.2px solid rgba(94, 125, 59, 0.52);
+      background: rgba(255, 252, 244, 0.95);
       color: var(--olive);
       cursor: pointer;
       vertical-align: middle;
+      white-space: nowrap;
     }
     .addr-copy-btn:active { transform: scale(0.95); }
     .map-card { margin: 16px 0 12px; border: 2px solid rgba(110, 155, 168, 0.45); border-radius: 6px; overflow: hidden; background: #fff; }
@@ -1176,8 +1215,10 @@
       <img class="emb-float" src="emb/fw2.png" alt="" style="width:102px;top:26px;left:4px;transform:rotate(10deg);" />
       <h2 class="sec-title">오시는 길</h2>
       <p class="venue-name">마곡 보타닉파크웨딩 · 카라홀</p>
-      <p class="venue-meta venue-addr-row"><span>주소: 서울 강서구 마곡중앙5로 6</span><button type="button" class="addr-copy-btn" data-copy="서울 강서구 마곡중앙5로 6" aria-label="예식장 주소 복사">복사</button></p>
-      <p class="venue-meta">예식장 번호 : <a href="tel:02-2662-8300">02-2662-8300</a></p>
+      <div class="venue-patch">
+        <p class="venue-meta venue-addr-row"><span class="venue-addr-text">서울 강서구 마곡중앙5로 6</span><button type="button" class="addr-copy-btn" data-copy="서울 강서구 마곡중앙5로 6" aria-label="예식장 주소 복사">복사</button></p>
+        <p class="venue-meta venue-tel-line">TEL &nbsp;<a href="tel:02-2662-8300">02-2662-8300</a></p>
+      </div>
 
       <div class="map-card-wrap">
         <img class="map-light-overlap" src="emb/t-light.png" alt="" />
