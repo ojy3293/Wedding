@@ -493,11 +493,23 @@
       box-shadow: 0 5px 14px rgba(34, 56, 62, 0.24);
       border-radius: 2px;
     }
-    /* All 4 photos use native 2:3 ratio (height: auto) with ZERO overlap! */
+    /* Page 1: 4 photos (native 2:3 ratio, ZERO overlap) */
     .gal-p1 { left: 4.5%; top: 2.5%; width: 49%; transform: rotate(-0.8deg); }
     .gal-p2 { right: 5.5%; top: 2.5%; width: 32%; transform: rotate(1.3deg); }
     .gal-p3 { left: 4.5%; bottom: 5%; width: 32%; transform: rotate(-1.4deg); }
     .gal-p4 { right: 4.5%; bottom: 4%; width: 54%; transform: rotate(0.7deg); }
+    /* Page 2: 3 photos (asymmetric trio — square hero + duo) */
+    .gal-p5 { left: 18%; top: 2.5%; width: 64%; transform: rotate(-1.1deg); }
+    .gal-p6 { left: 4.5%; bottom: 4.5%; width: 42%; transform: rotate(-1.8deg); }
+    .gal-p7 { right: 4.5%; bottom: 3.5%; width: 42%; transform: rotate(1.6deg); }
+    /* Page 3: 2 photos (diagonal editorial duo, ZERO overlap) */
+    .gal-p8 { left: 4.5%; top: 2.5%; width: 49%; transform: rotate(-1.2deg); }
+    .gal-p9 { right: 4.5%; bottom: 2.5%; width: 49%; transform: rotate(1.3deg); }
+    /* Page 4: 4 photos (reversed scrapbook quad, ZERO overlap) */
+    .gal-p11 { left: 4.5%; top: 3%; width: 34%; transform: rotate(-1.5deg); }
+    .gal-p10 { right: 4.5%; top: 2.5%; width: 52%; transform: rotate(0.9deg); }
+    .gal-p13 { left: 4.5%; bottom: 3%; width: 49%; transform: rotate(-0.9deg); }
+    .gal-p12 { right: 5%; bottom: 4%; width: 33%; transform: rotate(1.6deg); }
     .sky-thumbs {
       display: flex;
       gap: 7px;
@@ -1262,34 +1274,52 @@
     <section class="zine-sec-sky">
       <h2 class="sec-title sec-title-sm">우리의 순간</h2>
       <div class="sky-track" id="skyTrack">
+        <!-- Page 1: 4 photos -->
         <div class="sky-slide">
-      <div class="sky-collage">
-        <!-- Looping mustard thread connecting right-side stars -->
-        <svg class="sky-thread-layer" viewBox="0 0 390 540" fill="none">
-          <path d="M236 42 C202 88, 198 118, 224 128 C252 138, 210 198, 250 236" stroke="#C9B36B" stroke-width="1.8" stroke-linecap="round" opacity="0.82"/>
-          <path d="M242 40 C292 22, 344 58, 362 118 C374 162, 348 214, 272 240" stroke="#C9B36B" stroke-width="1.7" stroke-linecap="round" opacity="0.78"/>
-        </svg>
-
-        <!-- 4 REAL tappable wedding snap photos (NO overlap, NO star overlays!) -->
-        <div class="gal-item gal-olive gal-p1" data-src="photo1.jpg"><img src="photo1.jpg" alt="웨딩 스냅 1" /></div>
-        <div class="gal-item gal-torn gal-p2" data-src="photo2.jpg"><img src="photo2.jpg" alt="웨딩 스냅 2" /></div>
-        <div class="gal-item gal-torn gal-p3" data-src="photo3.jpg"><img src="photo3.jpg" alt="웨딩 스냅 3" /></div>
-        <div class="gal-item gal-olive gal-p4" data-src="photo4.jpg"><img src="photo4.jpg" alt="웨딩 스냅 4" /></div>
-      </div>
+          <div class="sky-collage">
+            <svg class="sky-thread-layer" viewBox="0 0 390 540" fill="none">
+              <path d="M236 42 C202 88, 198 118, 224 128 C252 138, 210 198, 250 236" stroke="#C9B36B" stroke-width="1.8" stroke-linecap="round" opacity="0.82"/>
+              <path d="M242 40 C292 22, 344 58, 362 118 C374 162, 348 214, 272 240" stroke="#C9B36B" stroke-width="1.7" stroke-linecap="round" opacity="0.78"/>
+            </svg>
+            <div class="gal-item gal-olive gal-p1" data-src="photo1.jpg"><img src="photo1.jpg" alt="웨딩 스냅 1" /></div>
+            <div class="gal-item gal-torn gal-p2" data-src="photo2.jpg"><img src="photo2.jpg" alt="웨딩 스냅 2" /></div>
+            <div class="gal-item gal-torn gal-p3" data-src="photo3.jpg"><img src="photo3.jpg" alt="웨딩 스냅 3" /></div>
+            <div class="gal-item gal-olive gal-p4" data-src="photo4.jpg"><img src="photo4.jpg" alt="웨딩 스냅 4" /></div>
+          </div>
         </div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo1.jpg"><img src="photo1.jpg" alt="웨딩 스냅 1" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo2.jpg"><img src="photo2.jpg" alt="웨딩 스냅 2" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo3.jpg"><img src="photo3.jpg" alt="웨딩 스냅 3" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo4.jpg"><img src="photo4.jpg" alt="웨딩 스냅 4" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo5.jpg"><img src="photo5.jpg" alt="웨딩 스냅 5" loading="lazy" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo6.jpg"><img src="photo6.jpg" alt="웨딩 스냅 6" loading="lazy" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo7.jpg"><img src="photo7.jpg" alt="웨딩 스냅 7" loading="lazy" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo8.jpg"><img src="photo8.jpg" alt="웨딩 스냅 8" loading="lazy" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo9.jpg"><img src="photo9.jpg" alt="웨딩 스냅 9" loading="lazy" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo10.jpg"><img src="photo10.jpg" alt="웨딩 스냅 10" loading="lazy" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo11.jpg"><img src="photo11.jpg" alt="웨딩 스냅 11" loading="lazy" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo12.jpg"><img src="photo12.jpg" alt="웨딩 스냅 12" loading="lazy" /></div></div>
-        <div class="sky-slide"><div class="sky-single-frame gal-item" data-src="photo13.jpg"><img src="photo13.jpg" alt="웨딩 스냅 13" loading="lazy" /></div></div>
+        <!-- Page 2: 3 photos (asymmetric trio) -->
+        <div class="sky-slide">
+          <div class="sky-collage">
+            <svg class="sky-thread-layer" viewBox="0 0 390 540" fill="none">
+              <path d="M62 215 C98 258, 162 240, 195 278 C228 314, 294 252, 332 292" stroke="#C9B36B" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+            </svg>
+            <div class="gal-item gal-olive gal-p5" data-src="photo5.jpg"><img src="photo5.jpg" alt="웨딩 스냅 5" loading="lazy" /></div>
+            <div class="gal-item gal-torn gal-p6" data-src="photo6.jpg"><img src="photo6.jpg" alt="웨딩 스냅 6" loading="lazy" /></div>
+            <div class="gal-item gal-olive gal-p7" data-src="photo7.jpg"><img src="photo7.jpg" alt="웨딩 스냅 7" loading="lazy" /></div>
+          </div>
+        </div>
+        <!-- Page 3: 2 photos (diagonal editorial duo) -->
+        <div class="sky-slide">
+          <div class="sky-collage">
+            <svg class="sky-thread-layer" viewBox="0 0 390 540" fill="none">
+              <path d="M235 120 C295 145, 315 215, 255 258 C195 300, 118 292, 138 368" stroke="#C9B36B" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+            </svg>
+            <div class="gal-item gal-olive gal-p8" data-src="photo8.jpg"><img src="photo8.jpg" alt="웨딩 스냅 8" loading="lazy" /></div>
+            <div class="gal-item gal-torn gal-p9" data-src="photo9.jpg"><img src="photo9.jpg" alt="웨딩 스냅 9" loading="lazy" /></div>
+          </div>
+        </div>
+        <!-- Page 4: 4 photos (reversed scrapbook quad) -->
+        <div class="sky-slide">
+          <div class="sky-collage">
+            <svg class="sky-thread-layer" viewBox="0 0 390 540" fill="none">
+              <path d="M158 92 C178 148, 128 192, 152 248 C178 308, 252 278, 272 342" stroke="#C9B36B" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+            </svg>
+            <div class="gal-item gal-torn gal-p11" data-src="photo11.jpg"><img src="photo11.jpg" alt="웨딩 스냅 11" loading="lazy" /></div>
+            <div class="gal-item gal-olive gal-p10" data-src="photo10.jpg"><img src="photo10.jpg" alt="웨딩 스냅 10" loading="lazy" /></div>
+            <div class="gal-item gal-olive gal-p13" data-src="photo13.jpg"><img src="photo13.jpg" alt="웨딩 스냅 13" loading="lazy" /></div>
+            <div class="gal-item gal-torn gal-p12" data-src="photo12.jpg"><img src="photo12.jpg" alt="웨딩 스냅 12" loading="lazy" /></div>
+          </div>
+        </div>
       </div>
       <div class="sky-thumbs" id="skyThumbs" aria-label="사진 미리보기 목록"></div>
       <div class="sky-dots" id="skyDots" aria-hidden="true"></div>
@@ -1488,6 +1518,22 @@
     document.querySelectorAll(".gal-item").forEach((item) => {
       item.addEventListener("click", () => openLightboxAt(item.dataset.src || ""));
     });
+    const skyTrackEl = document.getElementById("skyTrack");
+    const skyDotsEl = document.getElementById("skyDots");
+    if (skyTrackEl && skyDotsEl) {
+      const slideCount = skyTrackEl.querySelectorAll(".sky-slide").length;
+      skyDotsEl.innerHTML = "";
+      for (let i = 0; i < slideCount; i++) {
+        const d = document.createElement("span");
+        d.className = "sky-dot" + (i === 0 ? " active" : "");
+        skyDotsEl.appendChild(d);
+      }
+      const updateSkyDots = () => {
+        const idx = Math.max(0, Math.min(slideCount - 1, Math.round(skyTrackEl.scrollLeft / Math.max(1, skyTrackEl.clientWidth))));
+        skyDotsEl.querySelectorAll(".sky-dot").forEach((d, i) => d.classList.toggle("active", i === idx));
+      };
+      skyTrackEl.addEventListener("scroll", updateSkyDots, { passive: true });
+    }
     document.getElementById("lightboxClose").addEventListener("click", () => lightbox.classList.remove("open"));
 
     document.querySelectorAll(".env-btn").forEach((btn) => {
