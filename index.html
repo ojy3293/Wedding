@@ -384,14 +384,21 @@
     }
     .sky-track::-webkit-scrollbar { display: none; }
     .sky-slide {
+      position: relative;
       flex: 0 0 100%;
       scroll-snap-align: center;
       display: flex;
       align-items: center;
       justify-content: center;
+      padding: 4px 0 10px;
     }
-    .sky-single-frame {
+    .sky-single-frame,
+    .sky-slide .sky-single-frame.gal-item {
       position: relative;
+      top: auto;
+      left: auto;
+      right: auto;
+      bottom: auto;
       width: 82%;
       max-width: 320px;
       padding: 12px 12px 16px;
